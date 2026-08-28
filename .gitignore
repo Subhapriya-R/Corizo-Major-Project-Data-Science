@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Build scripts (not needed in repo)
+run_full_project.py
+inspect_csv.py
+build_*.py
+p3.py
+p4.py
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
